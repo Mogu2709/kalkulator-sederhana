@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kalkulator Mogu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="kalkulator">
+        
+        <!-- Layar -->
+        <div id="layar">0</div>
+
+        <!-- Tombol-tombol -->
+        <div id="tombol-grid">
+            <button class="btn-clear" onclick="clearDisplay()">C</button>
+            <button class="btn-operator" onclick="inputOperator('%')">%</button>
+            <button class="btn-operator" onclick="inputOperator('/')">÷</button>
+            <button class="btn-operator" onclick="inputOperator('*')">×</button>
+
+            <button onclick="inputAngka('7')">7</button>
+            <button onclick="inputAngka('8')">8</button>
+            <button onclick="inputAngka('9')">9</button>
+            <button class="btn-operator" onclick="inputOperator('-')">-</button>
+
+            <button onclick="inputAngka('4')">4</button>
+            <button onclick="inputAngka('5')">5</button>
+            <button onclick="inputAngka('6')">6</button>
+            <button class="btn-operator" onclick="inputOperator('+')">+</button>
+
+            <button onclick="inputAngka('1')">1</button>
+            <button onclick="inputAngka('2')">2</button>
+            <button onclick="inputAngka('3')">3</button>
+            <button class="btn-sama" onclick="hitung()">=</button>
+
+            <button class="btn-nol" onclick="inputAngka('0')">0</button>
+            <button onclick="inputAngka('.')">.</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
